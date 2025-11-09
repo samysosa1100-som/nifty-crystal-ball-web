@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NIFTY Crystal Ball</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>NIFTY Crystal Ball</h1>
+  </header>
+
+  <main>
+
+  <!-- === LEGEND === -->
+  <div class="legend">
+    <span style="color:green;">↑ Up</span> &nbsp;&nbsp;
+    <span style="color:red;">↓ Down</span> &nbsp;&nbsp;
+    <span style="color:orange;">↔ Flat</span> &nbsp;&nbsp;
+    <span style="color:green;">Error ≤ 0.2%</span> &nbsp;&nbsp;
+    <span style="color:red;">Error ≥ 0.2%</span>
+  </div>
+
+  <!-- === CURRENT FORECAST === -->
+  <section id="current">
+    <h2>Current Forecast</h2>
+
+    <div id="card">
+      <div id="arrow" class="arrow">↻</div>
+      <div class="metrics">
+        <p><strong>Forecast:</strong> ₹<span id="forecast">--</span></p>
+        <p><strong>Actual:</strong> ₹<span id="actual">--</span></p>
+        <p><strong>Abs Error:</strong> ₹<span id="absErr">--</span></p>
+        <p><strong>Error %:</strong> <span id="errPct">--</span></p>
+      </div>
+      <p class="date" id="asOf">As of --</p>
+    </div>
+
+    <button id="refresh">🔄 Refresh Data</button>
+  </section>
+
+  <!-- === PAST FORECASTS === -->
+  <section id="history">
+    <h2>Past Forecasts</h2>
+
+    <div id="history-card">
+      <p><strong>Month:</strong> Oct '25</p>
+      <p><strong>Average Error %:</strong> <span id="avgErr">--</span></p>
+    </div>
+  </section>
+
+</main>
+
+  <footer>
+    <p>Source : PP3b Residual _RC | © 2025 NIFTY Crystal Ball</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: "EB Garamond", Georgia, serif;
+  background-color: white;
+  color: #0b1f3a;
+  text-align: center;
+}
+
+header {
+  background-color: #0b1f3a;
+  color: white;
+  padding: 16px 0;
+}
+
+h1 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.legend {
+  margin: 10px auto 0;
+  font-size: 13px;
+  color: #444;
+}
+
+#card {
+  margin: 25px auto;
+  background: #fafafa;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: inline-block;
+  padding: 24px 32px;
+  text-align: left;
+}
+
+.arrow {
+  font-size: 64px;
+  text-align: center;
+}
+
+.metrics p {
+  margin: 6px 0;
+  font-size: 18px;
+}
+
+.date {
+  font-size: 13px;
+  color: #777;
+  text-align: center;
+  margin-top: 12px;
+}
+
+#refresh {
+  background-color: #0b1f3a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#refresh:hover {
+  background-color: #142b55;
+}
+
+footer {
+  font-size: 12px;
+  margin: 40px 0 10px;
+  color: #777;
+}
+section {
+  margin-top: 25px;
+  text-align: center;
+}
+
+#current h2,
+#history h2 {
+  font-size: 20px;
+  color: #0b1f3a;
+  margin-bottom: 10px;
+}
+
+/* Forecast card */
+#card {
+  margin: 0 auto;
+  background: #fafafa;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  padding: 24px 32px;
+  text-align: left;
+}
+
+/* Refresh button below card */
+#refresh {
+  display: block;
+  margin: 20px auto 0;
+  background-color: #0b1f3a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+#refresh:hover {
+  background-color: #142b55;
+}
+
+/* Past Forecasts */
+#history-card {
+  display: inline-block;
+  background: #f8f9fa;
+  padding: 18px 28px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+#history-card p {
+  margin: 5px 0;
+}
